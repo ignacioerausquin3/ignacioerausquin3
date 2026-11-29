@@ -23,7 +23,7 @@ I look at how a business actually works, find where it loses time and money, and
 | Project | What it does | Stack |
 |---|---|---|
 | [Appointment booking system](https://github.com/ignacioerausquin3/sistema-turnos-n8n) | Automates bookings for a car repair shop: form → Google Sheets → Google Calendar with customer invitation | n8n, Google Sheets API, Google Calendar API |
-| [Exchange-rate tracker](https://github.com/ignacioerausquin3/tipo-de-cambio-n8n) | Fetches the official and MEP dollar rates every business day, logs the gap in Google Sheets and emails a summary to purchasing | n8n, REST API (DolarApi), Google Sheets API, Gmail API |
+| [Exchange-rate tracker and price list](https://github.com/ignacioerausquin3/tipo-de-cambio-n8n) | Tracks the official and MEP dollar rates every business day, recalculates an imported-materials price list with input validation, alerts sales when the gap crosses a threshold, and reports failures | n8n, REST API (DolarApi), Google Sheets API, Gmail API |
 
 More projects coming as I work through my automation and data roadmap.
 
